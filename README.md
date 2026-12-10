@@ -130,3 +130,7 @@ This project demonstrates the combination of technical troubleshooting, security
 **Sajid Manzoor**  
 Data Analytics | Technical Operations | Microsoft Security  
 GitHub: https://github.com/sajidmanzoor730
+
+## Investigation reproducibility
+
+Record the query time range, relevant entity identifiers and observed evidence for each lab case. Validate KQL table and column names against the target workspace before executing templates; keep illustrative metrics separate from tenant results.
