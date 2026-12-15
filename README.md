@@ -136,4 +136,4 @@ GitHub: https://github.com/sajidmanzoor730
 Record the query time range, relevant entity identifiers and observed evidence for each lab case. Validate KQL table and column names against the target workspace before executing templates; keep illustrative metrics separate from tenant results.
 
 <!-- Maintenance verification guidance -->
-**Verification checklist:** Validate the time range and ingestion delay before interpreting missing events; use lab identities and redact tenant identifiers in screenshots.
+**How to verify:** For a reproducible Sentinel lab, record the UTC start and end time and the exact entity filter with the query. Check the same filter in a slightly wider time window before interpreting a missing event; distinguish delayed ingestion from an incorrect entity filter.
